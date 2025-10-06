@@ -1,0 +1,7 @@
+db,
+db =mysql.connector.connect(
+    host = "localhost",
+    user = "root",
+    password = "Mayank@2007",
+    database = "atm"
+)
