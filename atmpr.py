@@ -6,7 +6,7 @@ os.system("cls")
 db =mysql.connector.connect(
     host = "localhost",
     user = "root",
-    password = "Mayank@2007",
+    password = "your_pass",
     database = "atm"
 )
 cursor = db.cursor()
